@@ -1,0 +1,7 @@
+{
+    "name": "getithere",
+    "integrations": {
+      "capacitor": {}
+    },
+    "type": "react"
+}

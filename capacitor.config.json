@@ -1,0 +1,8 @@
+{
+  "appId": "io.ionic.getithere",
+  "appName": "getithere",
+  "bundledWebRuntime": false,
+  "npmClient": "npm",
+  "webDir": "build",
+  "cordova": {}
+}
